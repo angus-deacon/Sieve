@@ -44,7 +44,7 @@
 
 ## In progress / next up
 
-- [ ] **Semantic search page** (`/search`) — UI for querying notes by embedding similarity using the existing `match_chunks` RPC and `GET /api/retrieval/related`
+- [x] **Semantic search page** (`/search`) — query notes by meaning via embedding similarity
 - [ ] **Dashboard stats** — note count, project count, recent capture summary on the home page
 - [ ] **Refactor page server actions** to use shared `requireUser()` + `getString()` helpers (created in `lib/auth.ts` and `lib/utils/form.ts` but not yet applied to category/note/project pages)
 

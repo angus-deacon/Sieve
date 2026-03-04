@@ -9,6 +9,7 @@ const links = [
   { href: "/projects", label: "Projects" },
   { href: "/categories", label: "Categories" },
   { href: "/activity", label: "Activity" },
+  { href: "/search", label: "Search" },
 ];
 
 export default function Nav({ userEmail }: { userEmail: string | null }) {
